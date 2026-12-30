@@ -1,0 +1,38 @@
+name: Validate MiracRepository source
+
+on:
+  push:
+    paths:
+      - "apps.json"
+      - ".github/workflows/validate.yml"
+  pull_request:
+    paths:
+      - "apps.json"
+      - ".github/workflows/validate.yml"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON and source structure
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          data = json.loads(Path("apps.json").read_text(encoding="utf-8"))
+          assert isinstance(data.get("name"), str) and data["name"].strip()
+          assert isinstance(data.get("apps"), list)
+          assert isinstance(data.get("news", []), list)
+
+          seen = set()
+          for app in data["apps"]:
+              for key in ("name", "bundleIdentifier", "developerName", "localizedDescription", "iconURL", "versions"):
+                  assert key in app, f"Missing {key} in app entry"
+              bundle = app["bundleIdentifier"]
+              assert bundle not in seen, f"Duplicate bundleIdentifier: {bundle}"
+              seen.add(bundle)
+              assert isinstance(app["versions"], list)
+          print(f"Validated {len(data['apps'])} app entries.")
+          PY

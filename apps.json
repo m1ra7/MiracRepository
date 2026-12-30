@@ -1,0 +1,53 @@
+{
+  "name": "Mirac Repository",
+  "subtitle": "Apps made by Mirac",
+  "description": "Official AltStore and SideStore source for Vira Emulator, MCT Emlak, Ustax and future apps.",
+  "iconURL": "https://m1ra7.github.io/MiracRepository/icons/store-icon.png",
+  "headerURL": "https://m1ra7.github.io/MiracRepository/icons/store-header.png",
+  "website": "https://m1ra7.github.io/MiracRepository/",
+  "tintColor": "#66737F",
+  "featuredApps": [
+    "REPLACE_WITH_VIRA_BUNDLE_ID",
+    "REPLACE_WITH_MCT_BUNDLE_ID",
+    "REPLACE_WITH_USTAX_BUNDLE_ID"
+  ],
+  "apps": [
+    {
+      "name": "Vira Emulator",
+      "bundleIdentifier": "REPLACE_WITH_VIRA_BUNDLE_ID",
+      "developerName": "Mirac",
+      "subtitle": "Your Vira Emulator for iOS",
+      "localizedDescription": "iOS emulator application developed by Mirac. Replace this description with the actual supported systems, features and requirements.",
+      "iconURL": "https://m1ra7.github.io/MiracRepository/icons/vira-emu.png",
+      "tintColor": "#6673A0",
+      "category": "games",
+      "screenshots": [],
+      "versions": []
+    },
+    {
+      "name": "MCT Emlak",
+      "bundleIdentifier": "REPLACE_WITH_MCT_BUNDLE_ID",
+      "developerName": "Mirac",
+      "subtitle": "MCT Emlak real estate app",
+      "localizedDescription": "Mobile application for MCT Emlak. Replace this description with the actual app features.",
+      "iconURL": "https://m1ra7.github.io/MiracRepository/icons/mct-emlak.png",
+      "tintColor": "#66737F",
+      "category": "lifestyle",
+      "screenshots": [],
+      "versions": []
+    },
+    {
+      "name": "Ustax",
+      "bundleIdentifier": "REPLACE_WITH_USTAX_BUNDLE_ID",
+      "developerName": "Mirac",
+      "subtitle": "Ustax for iOS",
+      "localizedDescription": "Application developed by Mirac. Replace this description with the actual app purpose and features.",
+      "iconURL": "https://m1ra7.github.io/MiracRepository/icons/ustax.png",
+      "tintColor": "#66737F",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": []
+    }
+  ],
+  "news": []
+}
