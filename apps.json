@@ -1,23 +1,25 @@
 {
   "name": "Mirac Repository",
   "subtitle": "Apps made by Mirac",
-  "description": "Official AltStore and SideStore source for Vira Emulator, MCT Emlak, Ustax and future apps.",
+  "description": "Official AltStore and SideStore source for Vira Emulator, MCT Emlak, Ustax, CookieCup, DNA Analyzer and future apps.",
   "iconURL": "https://m1ra7.github.io/MiracRepository/icons/store-icon.png",
   "headerURL": "https://m1ra7.github.io/MiracRepository/icons/store-header.png",
   "website": "https://m1ra7.github.io/MiracRepository/",
   "tintColor": "#66737F",
   "featuredApps": [
-    "REPLACE_WITH_VIRA_BUNDLE_ID",
-    "REPLACE_WITH_MCT_BUNDLE_ID",
-    "REPLACE_WITH_USTAX_BUNDLE_ID"
+    "com.miracsoft.vira",
+    "com.mctemlak.ios",
+    "com.miracsoft.cookiecup",
+    "com.miracsoft.ustax",
+    "com.dnaanalyse.ios"
   ],
   "apps": [
     {
       "name": "Vira Emulator",
-      "bundleIdentifier": "REPLACE_WITH_VIRA_BUNDLE_ID",
+      "bundleIdentifier": "com.miracsoft.vira",
       "developerName": "Mirac",
       "subtitle": "Your Vira Emulator for iOS",
-      "localizedDescription": "iOS emulator application developed by Mirac. Replace this description with the actual supported systems, features and requirements.",
+      "localizedDescription": "iOS emulator application developed by Mirac.",
       "iconURL": "https://m1ra7.github.io/MiracRepository/icons/vira-emu.png",
       "tintColor": "#6673A0",
       "category": "games",
@@ -39,10 +41,10 @@
     },
     {
       "name": "MCT Emlak",
-      "bundleIdentifier": "REPLACE_WITH_MCT_BUNDLE_ID",
+      "bundleIdentifier": "com.mctemlak.ios",
       "developerName": "Mirac",
       "subtitle": "MCT Emlak real estate app",
-      "localizedDescription": "Mobile application for MCT Emlak. Replace this description with the actual app features.",
+      "localizedDescription": "Mobile application for MCT Emlak.",
       "iconURL": "https://m1ra7.github.io/MiracRepository/icons/mct-emlak.png",
       "tintColor": "#66737F",
       "category": "lifestyle",
@@ -61,7 +63,7 @@
     },
     {
       "name": "CookieCup",
-      "bundleIdentifier": "REPLACE_WITH_MCT_BUNDLE_ID",
+      "bundleIdentifier": "com.miracsoft.cookiecup",
       "developerName": "Mirac",
       "subtitle": "CookieCup",
       "localizedDescription": "Caffe App",
@@ -88,10 +90,10 @@
     },
     {
       "name": "Ustax",
-      "bundleIdentifier": "REPLACE_WITH_USTAX_BUNDLE_ID",
+      "bundleIdentifier": "com.miracsoft.ustax",
       "developerName": "Mirac",
       "subtitle": "Ustax for iOS",
-      "localizedDescription": "Application developed by Mirac. Replace this description with the actual app purpose and features.",
+      "localizedDescription": "Application developed by Mirac.",
       "iconURL": "https://m1ra7.github.io/MiracRepository/icons/ustax.png",
       "tintColor": "#66737F",
       "category": "utilities",
@@ -102,7 +104,7 @@
         {
           "version": "1.0",
           "date": "2026-12-30",
-          "downloadURL": "https://github.com/m1ra7/MiracRepository/releases/download/Vira/ViraEmulator.ipa",
+          "downloadURL": "REPLACE_WITH_USTAX_RELEASE_IPA_URL",
           "size": 0,
           "minOSVersion": "15.0"
         }
@@ -110,10 +112,10 @@
     },
     {
       "name": "DNA Analyzer",
-      "bundleIdentifier": "REPLACE_WITH_USTAX_BUNDLE_ID",
+      "bundleIdentifier": "com.dnaanalyse.ios",
       "developerName": "Mirac",
       "subtitle": "DNA analyzer for iOS",
-      "localizedDescription": "Application developed by Mirac. Replace this description with the actual app purpose and features.",
+      "localizedDescription": "DNA analysis application developed by Mirac.",
       "iconURL": "https://m1ra7.github.io/MiracRepository/icons/dna-analyzer.png",
       "tintColor": "#66737F",
       "category": "utilities",
