@@ -21,8 +21,21 @@
       "iconURL": "https://m1ra7.github.io/MiracRepository/icons/vira-emu.png",
       "tintColor": "#6673A0",
       "category": "games",
-      "screenshots": [],
-      "versions": []
+      "screenshots": [
+        "https://m1ra7.github.io/MiracRepository/screenshots/vira-emulator/image1.png",
+        "https://m1ra7.github.io/MiracRepository/screenshots/vira-emulator/image2.png",
+        "https://m1ra7.github.io/MiracRepository/screenshots/vira-emulator/image3.png",
+        "https://m1ra7.github.io/MiracRepository/screenshots/vira-emulator/image4.png"
+      ],
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/m1ra7/MiracRepository/releases/download/Vira/ViraEmulator.ipa",
+          "size": 0,
+          "minOSVersion": "15.0"
+        }
+      ]
     },
     {
       "name": "MCT Emlak",
@@ -33,8 +46,45 @@
       "iconURL": "https://m1ra7.github.io/MiracRepository/icons/mct-emlak.png",
       "tintColor": "#66737F",
       "category": "lifestyle",
-      "screenshots": [],
-      "versions": []
+      "screenshots": [
+        "https://m1ra7.github.io/MiracRepository/screenshots/mct-emlak/image1.png"
+      ],
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/m1ra7/MiracRepository/releases/download/mct-emlak-rize/MCTEmlak.ipa",
+          "size": 0,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "CookieCup",
+      "bundleIdentifier": "REPLACE_WITH_MCT_BUNDLE_ID",
+      "developerName": "Mirac",
+      "subtitle": "CookieCup",
+      "localizedDescription": "Caffe App",
+      "iconURL": "https://m1ra7.github.io/MiracRepository/icons/cookiecup.png",
+      "tintColor": "#66737F",
+      "category": "lifestyle",
+      "screenshots": [
+        "https://m1ra7.github.io/MiracRepository/screenshots/cookiecup/image1.png",
+        "https://m1ra7.github.io/MiracRepository/screenshots/cookiecup/image2.png",
+        "https://m1ra7.github.io/MiracRepository/screenshots/cookiecup/image3.png",
+        "https://m1ra7.github.io/MiracRepository/screenshots/cookiecup/image4.png",
+        "https://m1ra7.github.io/MiracRepository/screenshots/cookiecup/image5.png",
+        "https://m1ra7.github.io/MiracRepository/screenshots/cookiecup/image6.png"
+      ],
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/m1ra7/MiracRepository/releases/download/CookieCup/CookieCup.ipa",
+          "size": 0,
+          "minOSVersion": "15.0"
+        }
+      ]
     },
     {
       "name": "Ustax",
@@ -45,8 +95,42 @@
       "iconURL": "https://m1ra7.github.io/MiracRepository/icons/ustax.png",
       "tintColor": "#66737F",
       "category": "utilities",
-      "screenshots": [],
-      "versions": []
+      "screenshots": [
+        "https://m1ra7.github.io/MiracRepository/screenshots/ustax/image1.png"
+      ],
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/m1ra7/MiracRepository/releases/download/Vira/ViraEmulator.ipa",
+          "size": 0,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "DNA Analyzer",
+      "bundleIdentifier": "REPLACE_WITH_USTAX_BUNDLE_ID",
+      "developerName": "Mirac",
+      "subtitle": "DNA analyzer for iOS",
+      "localizedDescription": "Application developed by Mirac. Replace this description with the actual app purpose and features.",
+      "iconURL": "https://m1ra7.github.io/MiracRepository/icons/dna-analyzer.png",
+      "tintColor": "#66737F",
+      "category": "utilities",
+      "screenshots": [
+        "https://m1ra7.github.io/MiracRepository/screenshots/dna-analyzer/image1.png",
+        "https://m1ra7.github.io/MiracRepository/screenshots/dna-analyzer/image2.png",
+        "https://m1ra7.github.io/MiracRepository/screenshots/dna-analyzer/image3.png"
+      ],
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/m1ra7/MiracRepository/releases/download/dna-analyzer/DNA-Analyzer.ipa",
+          "size": 0,
+          "minOSVersion": "15.0"
+        }
+      ]
     }
   ],
   "news": []
