@@ -36,7 +36,7 @@
           "buildVersion": "1",
           "date": "2026-12-30",
           "downloadURL": "https://github.com/m1ra7/MiracRepository/releases/download/Vira/ViraEmulator.ipa",
-          "size": 0,
+          "size": 149.5,
           "minOSVersion": "15.0",
           "localizedDescription": "Erstveröffentlichung von Vira Emulator."
         }
@@ -60,7 +60,7 @@
           "buildVersion": "1",
           "date": "2026-12-30",
           "downloadURL": "https://github.com/m1ra7/MiracRepository/releases/download/mct-emlak-rize/MCTEmlak.ipa",
-          "size": 0,
+          "size": 1.3,
           "minOSVersion": "15.0",
           "localizedDescription": "Erstveröffentlichung von MCT Emlak für iOS."
         }
@@ -89,7 +89,7 @@
           "buildVersion": "1",
           "date": "2026-12-30",
           "downloadURL": "https://github.com/m1ra7/MiracRepository/releases/download/CookieCup/CookieCup.ipa",
-          "size": 0,
+          "size": 168.5,
           "minOSVersion": "15.0",
           "localizedDescription": "Erstveröffentlichung von CookieCup."
         }
@@ -129,7 +129,7 @@
           "buildVersion": "1",
           "date": "2026-12-30",
           "downloadURL": "https://github.com/m1ra7/MiracRepository/releases/download/dna-analyzer/DNA-Analyzer.ipa",
-          "size": 0,
+          "size": 13.9,
           "minOSVersion": "15.0",
           "localizedDescription": "Erstveröffentlichung von DNA Analyzer."
         }
