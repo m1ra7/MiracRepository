@@ -1,8 +1,9 @@
 {
   "name": "Mirac Repository",
-  "subtitle": "Apps made by Mirac",
-  "description": "Official AltStore and SideStore source for Vira Emulator, MCT Emlak, Ustax, CookieCup, DNA Analyzer and future apps.",
-  "iconURL": "https://m1ra7.github.io/MiracRepository/icons/store-icon.png",
+  "identifier": "com.mirac.repository",
+  "subtitle": "Entwickelt von Mirac",
+  "description": "Willkommen im offiziellen Mirac Repository. Entdecken Sie eine Sammlung eigenständig entwickelter iOS-Anwendungen.",
+  "iconURL": "https://m1ra7.github.io/MiracRepository/icons/store-header.png",
   "headerURL": "https://m1ra7.github.io/MiracRepository/icons/store-header.png",
   "website": "https://m1ra7.github.io/MiracRepository/",
   "tintColor": "#66737F",
@@ -18,12 +19,12 @@
       "name": "Vira Emulator",
       "bundleIdentifier": "com.miracsoft.vira",
       "developerName": "Mirac",
-      "subtitle": "Your Vira Emulator for iOS",
-      "localizedDescription": "iOS emulator application developed by Mirac.",
-      "iconURL": "https://m1ra7.github.io/MiracRepository/icons/vira-emu.png",
+      "subtitle": "Eine neue Perspektive auf Emulation.",
+      "localizedDescription": "Vira Emulator ist ein modernes Emulationsprojekt für iOS, das mit besonderem Augenmerk auf Benutzerfreundlichkeit und ein durchdachtes Design entwickelt wurde. Die Anwendung verbindet eine intuitive Bedienoberfläche mit einer übersichtlichen Struktur und schafft eine komfortable Umgebung für die Emulation auf mobilen Apple-Geräten. Das Ziel ist ein modernes, zugängliches und angenehm gestaltetes Nutzungserlebnis.",
+      "iconURL": "https://m1ra7.github.io/MiracRepository/icons/vira.png",
       "tintColor": "#6673A0",
       "category": "games",
-      "screenshots": [
+      "screenshotURLs": [
         "https://m1ra7.github.io/MiracRepository/screenshots/vira-emulator/image1.png",
         "https://m1ra7.github.io/MiracRepository/screenshots/vira-emulator/image2.png",
         "https://m1ra7.github.io/MiracRepository/screenshots/vira-emulator/image3.png",
@@ -32,10 +33,12 @@
       "versions": [
         {
           "version": "1.0",
+          "buildVersion": "1",
           "date": "2026-12-30",
           "downloadURL": "https://github.com/m1ra7/MiracRepository/releases/download/Vira/ViraEmulator.ipa",
           "size": 0,
-          "minOSVersion": "15.0"
+          "minOSVersion": "15.0",
+          "localizedDescription": "Erstveröffentlichung von Vira Emulator."
         }
       ]
     },
@@ -43,21 +46,23 @@
       "name": "MCT Emlak",
       "bundleIdentifier": "com.mctemlak.ios",
       "developerName": "Mirac",
-      "subtitle": "MCT Emlak real estate app",
-      "localizedDescription": "Mobile application for MCT Emlak.",
+      "subtitle": "Ihre Immobilie. Einfach entdecken.",
+      "localizedDescription": "MCT Emlak bietet Ihnen eine moderne und komfortable Möglichkeit, Immobilien zu entdecken. Durchsuchen Sie verfügbare Immobilienangebote, informieren Sie sich über wichtige Objektdetails wie Zimmeranzahl, Badezimmer, Etage und Gebäudealter und entdecken Sie jede Immobilie in einer ausführlichen Bildergalerie. Dank der integrierten Kartenansicht können Sie Standorte bequem erkunden. Speichern Sie interessante Angebote in Ihrer persönlichen Favoritenliste und greifen Sie jederzeit darauf zurück. Eine übersichtliche Immobilienplattform mit einer intuitiven Bedienung und einem modernen Design.",
       "iconURL": "https://m1ra7.github.io/MiracRepository/icons/mct-emlak.png",
       "tintColor": "#66737F",
       "category": "lifestyle",
-      "screenshots": [
+      "screenshotURLs": [
         "https://m1ra7.github.io/MiracRepository/screenshots/mct-emlak/image1.png"
       ],
       "versions": [
         {
           "version": "1.0",
+          "buildVersion": "1",
           "date": "2026-12-30",
           "downloadURL": "https://github.com/m1ra7/MiracRepository/releases/download/mct-emlak-rize/MCTEmlak.ipa",
           "size": 0,
-          "minOSVersion": "15.0"
+          "minOSVersion": "15.0",
+          "localizedDescription": "Erstveröffentlichung von MCT Emlak für iOS."
         }
       ]
     },
@@ -65,12 +70,12 @@
       "name": "CookieCup",
       "bundleIdentifier": "com.miracsoft.cookiecup",
       "developerName": "Mirac",
-      "subtitle": "CookieCup",
-      "localizedDescription": "Caffe App",
+      "subtitle": "Ein digitales Café-Erlebnis.",
+      "localizedDescription": "CookieCup bringt das Café-Erlebnis in eine moderne digitale Umgebung. Entdecken Sie eine stilvoll gestaltete Anwendung mit einer übersichtlichen Benutzeroberfläche und einer ansprechenden Präsentation verschiedener Produkte. Das durchdachte Design und die intuitive Navigation sorgen für eine angenehme Bedienung. CookieCup verbindet eine moderne digitale Erfahrung mit der besonderen Atmosphäre eines Cafés.",
       "iconURL": "https://m1ra7.github.io/MiracRepository/icons/cookiecup.png",
       "tintColor": "#66737F",
       "category": "lifestyle",
-      "screenshots": [
+      "screenshotURLs": [
         "https://m1ra7.github.io/MiracRepository/screenshots/cookiecup/image1.png",
         "https://m1ra7.github.io/MiracRepository/screenshots/cookiecup/image2.png",
         "https://m1ra7.github.io/MiracRepository/screenshots/cookiecup/image3.png",
@@ -81,10 +86,12 @@
       "versions": [
         {
           "version": "1.0",
+          "buildVersion": "1",
           "date": "2026-12-30",
           "downloadURL": "https://github.com/m1ra7/MiracRepository/releases/download/CookieCup/CookieCup.ipa",
           "size": 0,
-          "minOSVersion": "15.0"
+          "minOSVersion": "15.0",
+          "localizedDescription": "Erstveröffentlichung von CookieCup."
         }
       ]
     },
@@ -92,34 +99,26 @@
       "name": "Ustax",
       "bundleIdentifier": "com.miracsoft.ustax",
       "developerName": "Mirac",
-      "subtitle": "Ustax for iOS",
-      "localizedDescription": "Application developed by Mirac.",
+      "subtitle": "Ustax für iOS.",
+      "localizedDescription": "Ustax ist eine eigenständig entwickelte iOS-Anwendung von Mirac. Die Anwendung wurde mit dem Ziel entwickelt, eine moderne, übersichtliche und benutzerfreundliche digitale Lösung bereitzustellen. Eine intuitive Bedienung und eine klar strukturierte Benutzeroberfläche stehen dabei im Mittelpunkt.",
       "iconURL": "https://m1ra7.github.io/MiracRepository/icons/ustax.png",
       "tintColor": "#66737F",
       "category": "utilities",
-      "screenshots": [
+      "screenshotURLs": [
         "https://m1ra7.github.io/MiracRepository/screenshots/ustax/image1.png"
       ],
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-30",
-          "downloadURL": "REPLACE_WITH_USTAX_RELEASE_IPA_URL",
-          "size": 0,
-          "minOSVersion": "15.0"
-        }
-      ]
+      "versions": []
     },
     {
       "name": "DNA Analyzer",
       "bundleIdentifier": "com.dnaanalyse.ios",
       "developerName": "Mirac",
-      "subtitle": "DNA analyzer for iOS",
-      "localizedDescription": "DNA analysis application developed by Mirac.",
+      "subtitle": "Entdecken Sie Ihre genetischen Informationen.",
+      "localizedDescription": "DNA Analyzer ermöglicht einen strukturierten Einblick in die Welt der genetischen Informationen. Entdecken Sie verschiedene genetische Merkmale, Genbewertungen und individuelle Auswertungen. Die Anwendung umfasst Bereiche wie genetisch bedingte Eigenschaften, mögliche gesundheitliche Risikofaktoren sowie Erkenntnisse zu Ernährung und Fitness. Übersichtlich aufbereitete Informationen und eine moderne Benutzeroberfläche helfen dabei, komplexe genetische Zusammenhänge verständlicher darzustellen. DNA Analyzer verbindet Technologie und Datenanalyse zu einer informativen digitalen Erfahrung. Die dargestellten Informationen dienen ausschließlich Informationszwecken und ersetzen keine medizinische Beratung oder Diagnose.",
       "iconURL": "https://m1ra7.github.io/MiracRepository/icons/dna-analyzer.png",
       "tintColor": "#66737F",
       "category": "utilities",
-      "screenshots": [
+      "screenshotURLs": [
         "https://m1ra7.github.io/MiracRepository/screenshots/dna-analyzer/image1.png",
         "https://m1ra7.github.io/MiracRepository/screenshots/dna-analyzer/image2.png",
         "https://m1ra7.github.io/MiracRepository/screenshots/dna-analyzer/image3.png"
@@ -127,10 +126,12 @@
       "versions": [
         {
           "version": "1.0",
+          "buildVersion": "1",
           "date": "2026-12-30",
           "downloadURL": "https://github.com/m1ra7/MiracRepository/releases/download/dna-analyzer/DNA-Analyzer.ipa",
           "size": 0,
-          "minOSVersion": "15.0"
+          "minOSVersion": "15.0",
+          "localizedDescription": "Erstveröffentlichung von DNA Analyzer."
         }
       ]
     }
