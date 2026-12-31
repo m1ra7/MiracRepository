@@ -3,8 +3,8 @@
   "identifier": "com.mirac.repository",
   "subtitle": "Entwickelt von Mirac",
   "description": "Willkommen im offiziellen Mirac Repository. Entdecken Sie eine Sammlung eigenständig entwickelter iOS-Anwendungen.",
-  "iconURL": "https://m1ra7.github.io/MiracRepository/icons/store-header.png",
-  "headerURL": "https://m1ra7.github.io/MiracRepository/icons/store-header.png",
+  "iconURL": "https://m1ra7.github.io/MiracRepository/icons/store-logo.png",
+  "headerURL": "https://m1ra7.github.io/MiracRepository/icons/store-logo.png",
   "website": "https://m1ra7.github.io/MiracRepository/",
   "sourceURL": "https://m1ra7.github.io/MiracRepository/apps.json",
   "tintColor": "#66737F",
@@ -105,9 +105,9 @@
       "tintColor": "#66737F",
       "category": "utilities",
       "screenshotURLs": [
-        "https://m1ra7.github.io/MiracRepository/screenshots/dna-analyzer/image1.png",
-        "https://m1ra7.github.io/MiracRepository/screenshots/dna-analyzer/image2.png",
-        "https://m1ra7.github.io/MiracRepository/screenshots/dna-analyzer/image3.png"
+        "https://m1ra7.github.io/MiracRepository/screenshots/dna-analyzer/image1.jpeg",
+        "https://m1ra7.github.io/MiracRepository/screenshots/dna-analyzer/image2.jpeg",
+        "https://m1ra7.github.io/MiracRepository/screenshots/dna-analyzer/image3.jpeg"
       ],
       "versions": [
         {
